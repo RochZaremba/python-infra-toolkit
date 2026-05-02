@@ -1,10 +1,15 @@
 import argparse
 import shutil
 import os
+def calculate_usage_precent(used:int,total:int):
+    return round((used/total)*100,  2)
+
 def get_disk_usage_report(path,warning,critical):
     pass
+
 def curent_dir() -> str:
     return os.getcwd()
+
 def parse_args() ->argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Simple program to check disc status"
