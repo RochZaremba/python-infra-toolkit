@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-infra-toolkit"
+version = "0.1.0"
+description = "A simple CLI toolkit for infrastructure utilities and disk usage reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "Roch Zaremba", email = "rochzaremba@gmail.com" },
+]
+keywords = ["cli", "disk-usage", "infrastructure", "monitoring"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Monitoring",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+]
+
+[project.scripts]
+disk-report = "disc_report:main"
+
+[project.urls]
+Repository = "https://github.com/RochZaremba/python-infra-toolkit"
+
+[tool.setuptools]
+package-dir = { "" = "scr" }
+py-modules = ["disc_report"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

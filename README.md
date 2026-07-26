@@ -22,7 +22,7 @@ Part of the **python-infra-toolkit** project focused on building practical infra
 Run the script from terminal:
 
 ```bash
-python disk_report.py --path /home --warning 80 --critical 90
+disk-report--path /home --warning 80 --critical 90
 ```
 
 ### Arguments

@@ -1,0 +1,2 @@
+[console_scripts]
+disk-report = disc_report:main
